@@ -2,7 +2,7 @@
 
 # Hi there, I'm Shahid Jamadar 👋
 
-### Cloud & DevOps Engineer | AWS Cloud Practitioner
+### Cloud & DevOps Engineer | AWS Certified Solutions Architect – Associate
 
 <p>
   <a href="https://github.com/shahid7879">
